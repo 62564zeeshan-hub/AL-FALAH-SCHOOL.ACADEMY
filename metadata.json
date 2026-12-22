@@ -1,0 +1,6 @@
+{
+  "name": "AL-FALAH School & Academy",
+  "description": "Official dual-portal academic website and Principal management console for AL-FALAH School & Academy, Talib Gunj Chowk, Raiwind Road, Lahore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
